@@ -1,0 +1,32 @@
+{
+    "casafamiglia": [
+        {
+            "tutor": [
+                {
+                    "denominazione": "Harsh Kumar",
+                    "cf": "jnakmifn76e88"
+                },
+                {
+                    "denominazione": "Francesco Tersigni",
+                    "cf": "FGATBJ658BGG870"
+                },
+                {
+                    "denominazione": "Matteo Pisellini",
+                    "cf": "uwdnfusnfuna878"
+                }
+            ],
+            "dimensioni": 67,
+            "capienza": 21
+        },
+        {
+            "tutor": [
+                {
+                    "denominazione": "Flavio Giannini",
+                    "cf": "GNNFLV07P26E958P"
+                }
+            ],
+            "dimensioni": 69,
+            "capienza": 88
+        }
+    ]   
+}
